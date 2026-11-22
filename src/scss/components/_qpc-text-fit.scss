@@ -1,0 +1,42 @@
+// text fit: ogni riga è un blocco con il suo --text-fit, stessa sintassi
+// della proprietà CSS vera (none | grow | shrink, più il limite in %)
+.qpc-text-fit {
+  width: min(60rem, calc(100vw - 2rem));
+  min-width: 10rem;
+  max-width: calc(100vw - 2rem);
+  margin: 0;
+  padding: 1.5rem;
+  border: 1px dashed rgb(237 236 242 / .3);
+  line-height: 1.1;
+  // la maniglia in basso a destra: si vede il testo adattarsi senza toccare la finestra
+  resize: horizontal;
+  overflow: hidden;
+
+  // text-fit vale per i blocchi: gli span lo diventano
+  &__line {
+    display: block;
+    font-size: clamp(1.25rem, 3vw, 2.5rem);
+    white-space: nowrap;
+
+    & + & { margin-top: .4em; }
+
+    &--grow { --text-fit: grow; font-weight: 800; }
+    &--shrink { --text-fit: shrink; font-weight: 300; }
+    &--grow-max { --text-fit: grow 150%; font-weight: 600; }
+    // quello che avanza lo taglia il bordo del paragrafo (overflow: hidden)
+    &--shrink-min { --text-fit: shrink 80%; font-weight: 300; }
+    &--none { --text-fit: none; font-weight: 400; opacity: .6; }
+  }
+
+  // quale dei due motori sta lavorando
+  &__engine {
+    position: fixed;
+    top: 1.5rem;
+    left: 1.5rem;
+    margin: 0;
+    font: 500 .75rem/1 ui-monospace, monospace;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    opacity: .6;
+  }
+}
