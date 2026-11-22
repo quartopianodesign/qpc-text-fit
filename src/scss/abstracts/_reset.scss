@@ -1,0 +1,16 @@
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+// la pagina: il paragrafo al centro, alto 100vh
+body {
+  display: grid;
+  place-content: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 1rem;
+  background: var(--ground);
+  color: var(--soft);
+  font-family: "Inter", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
