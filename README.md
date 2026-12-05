@@ -3,6 +3,8 @@
 La proprietà CSS [`text-fit`](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-fit) fa crescere o stringere il testo finché la riga non riempie esattamente il suo contenitore. È molto comoda, ma per ora c'è solo in Chrome ed Edge.
 QPC Text Fit la emula in JavaScript, così funziona in tutti i browser: una utility leggera, 44 righe di codice, senza librerie. Dove `text-fit` esiste usa quella vera e non misura niente.
 
+**Demo su CodePen:** https://codepen.io/qpcmos/pen/NPjJKwO
+
 - **Stessa sintassi** della proprietà: `none`, `grow`, `shrink`, più il limite in percentuale (`grow 150%`, `shrink 80%`)
 - **Il valore sta nel CSS**, in una variabile `--text-fit`, dentro le classi che si vogliono
 - **Si riadatta da sola** quando cambia la larghezza (finestra o contenitore) e quando arrivano i font web
