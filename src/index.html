@@ -18,7 +18,6 @@
     <span class="qpc-text-fit__line qpc-text-fit__line--none">Questa resta com'è</span>
   </p>
 
-  <p class="qpc-text-fit__engine"></p>
 
   <div class="qpc-info">
     <button class="qpc-info__toggle" type="button" aria-label="Informazioni" aria-haspopup="dialog">
@@ -37,7 +36,6 @@
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       const { native } = QPC.textFit({ selector: '.qpc-text-fit__line' });
-      mos('.qpc-text-fit__engine', el => { el.textContent = native ? 'text-fit nativo' : 'emulazione JS'; });
     });
   </script>
 
